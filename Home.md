@@ -5,5 +5,9 @@
 
 - Native(Crossplatform / iOS / Android)は Storyboard(iOS) / axml Interface Editor(Android)みたいな Platform依存の環境になるので、Xamarin.Formsから始まります。
 
+# Troubleshooting
+- Failed to get the Java SDK Version. Found java version "x.x.x"  
+  -> [Install Java8](https://qiita.com/seijikohara/items/56cc4ac83ef9d686fab2)
+
 # Appendix
 - [[IDE : Visual Studio|IDE-:-Visual-Studio]]
