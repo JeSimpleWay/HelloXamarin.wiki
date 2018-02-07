@@ -11,3 +11,5 @@ XamarinはVisual StudioをIDEで提供してます。（Windows / macOS）
 - Visual Studio for Macは既存のMonoDevelop IDEをBaseにしているので、
 IDEに問題があるときにはMonoDevelopで検索すれば解決方法がでる時もあります。
 
+## iOS Develop on Windows
+- [MacでBuild Hostを設定すればWindowsのVisual StudioからもiOSの開発やBuildができます。](https://developer.xamarin.com/guides/ios/getting_started/installation/windows/)
