@@ -17,4 +17,4 @@
   - AngularをView Frameworkで使用
 - Phonegap
   - Cordova ディストリビュータ
-  - Adobeが取得
+  - Acquired by Adobe
