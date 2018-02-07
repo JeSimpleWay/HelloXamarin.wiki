@@ -5,6 +5,8 @@
 
 - Native(Crossplatform / iOS / Android)は Storyboard(iOS) / axml Interface Editor(Android)みたいな Platform依存の環境になるので、Xamarin.Formsから始まります。
 
+- [Visual Studio App Center](https://www.visualstudio.com/app-center/)で Build, Deploy, Crash Reports, Push Notificationsなどの機能をCloudから提供
+
 # Troubleshooting
 - Failed to get the Java SDK Version. Found java version "x.x.x"  
   -> [Install Java8](https://qiita.com/seijikohara/items/56cc4ac83ef9d686fab2)
