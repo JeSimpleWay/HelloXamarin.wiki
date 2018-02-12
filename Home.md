@@ -11,6 +11,9 @@
 - Failed to get the Java SDK Version. Found java version "x.x.x"  
   -> [Install Java8](https://qiita.com/seijikohara/items/56cc4ac83ef9d686fab2)
 
+- Error: No resource found that matches the given name (at 'theme' with value '@style/MainTheme')
+  - Change `MainTheme` to `MyTheme` in MainActivity.cs(Droid)
+
 # Appendix
 - [[IDE : Visual Studio|IDE-:-Visual-Studio]]
 - [[Alternative Cross Platform Frameworks]]
