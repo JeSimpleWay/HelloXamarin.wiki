@@ -13,3 +13,6 @@ IDEに問題があるときにはMonoDevelopで検索すれば解決方法がで
 
 ## iOS Develop on Windows
 - [MacでBuild Hostを設定すればWindowsのVisual StudioからもiOSの開発やBuildができます。](https://developer.xamarin.com/guides/ios/getting_started/installation/windows/)
+
+## Useful Hotkeys
+- Ctrl + Tab : Switch to last file tab (Short) , Open panel for opened tabs (Long)
