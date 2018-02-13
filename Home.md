@@ -15,7 +15,6 @@
   -> Change `MainTheme` to `MyTheme` in MainActivity.cs(Droid)
 
 # More ...
-- [Lottie : Animation Framework](https://github.com/martijn00/LottieXamarin)
 - [Xamarin.Forms Samples](https://developer.xamarin.com/samples/xamarin-forms/all)
 - [Awesome Xamarin by benoitjadinon](https://github.com/benoitjadinon/awesome-xamarin)
 - [Awesome Xamarin by MarcBruins](https://github.com/MarcBruins/awesome-xamarin#animation)
