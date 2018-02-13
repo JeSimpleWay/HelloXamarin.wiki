@@ -14,6 +14,10 @@
 - Error: No resource found that matches the given name (at 'theme' with value '@style/MainTheme')  
   -> Change `MainTheme` to `MyTheme` in MainActivity.cs(Droid)
 
+# Awesome
+- [Awesome Xamarin by benoitjadinon](https://github.com/benoitjadinon/awesome-xamarin)
+- [Awesome Xamarin by MarcBruins](https://github.com/MarcBruins/awesome-xamarin#animation)
+
 # Appendix
 - [[IDE : Visual Studio|IDE-:-Visual-Studio]]
 - [[Alternative Cross Platform Frameworks]]
