@@ -14,8 +14,9 @@
 - Error: No resource found that matches the given name (at 'theme' with value '@style/MainTheme')  
   -> Change `MainTheme` to `MyTheme` in MainActivity.cs(Droid)
 
-# Resources
-- [Xamarin Form Samples](https://developer.xamarin.com/samples/xamarin-forms/all)
+# More ...
+- [Lottie : Animation Framework](https://github.com/martijn00/LottieXamarin)
+- [Xamarin.Forms Samples](https://developer.xamarin.com/samples/xamarin-forms/all)
 - [Awesome Xamarin by benoitjadinon](https://github.com/benoitjadinon/awesome-xamarin)
 - [Awesome Xamarin by MarcBruins](https://github.com/MarcBruins/awesome-xamarin#animation)
 
